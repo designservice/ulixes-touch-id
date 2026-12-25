@@ -2,7 +2,7 @@
 
 Use Touch ID or your Mac login to unlock the privacy screen in [Ulixes](https://github.com/designservice/ulixes). This optional companion works on macOS only and requires the main plugin.
 
-[Download 1.3.0 for Mac](https://github.com/designservice/ulixes-touch-id/releases/download/1.3.0/Ulixes-Touch-ID-1.3.0.zip) · [简体中文](#使用说明)
+[Download 1.3.1 for Mac](https://github.com/designservice/ulixes-touch-id/releases/download/1.3.1/Ulixes-Touch-ID-1.3.1.zip) · [简体中文](#使用说明)
 
 ## Setup
 
